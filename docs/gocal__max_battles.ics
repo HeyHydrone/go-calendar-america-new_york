@@ -12,32 +12,14 @@ X-PUBLISHED-TTL:PT1440M
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260310T190000Z
+DTSTART:20260312T062150Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:gigantamax-inteleon-max-battle-day-2026
-DTSTAMP:20261206T055519Z
-SUMMARY:[MB] Gigantamax Inteleon Max Battle Day
-DESCRIPTION:Starts at 19:00 EST\, ends at 22:00 EST.\n\nhttps://leekduck.co
- m/events/gigantamax-inteleon-max-battle-day-2026/
-URL:https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
- 026/2026-12-05-gigantamax-inteleon-max-battle-day-2026/gigantamax-inteleon
- -max-battle-day.jpg
-DTSTART:20261205T190000Z
-DTEND:20261205T220000Z
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[MB] Gigantamax Inteleon Max Battle Day
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:max-battle-day-january-2027
-DTSTAMP:20261206T055519Z
+DTSTAMP:20261207T062150Z
 SUMMARY:[MB] Max Battle Day
 DESCRIPTION:Starts at 19:00 EST\, ends at 22:00 EST.\n\nhttps://leekduck.co
  m/events/max-battle-day-january-2027/
