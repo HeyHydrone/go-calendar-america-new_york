@@ -12,47 +12,32 @@ X-PUBLISHED-TTL:PT1440M
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260317T190000Z
+DTSTART:20260320T182522Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:december-communityday2026
-DTSTAMP:20261214T123342Z
-SUMMARY:[CD] December Community Day 2026
-DESCRIPTION:Starts at 19:00 EST\, ends at 22:00 EST.\n\nhttps://leekduck.co
- m/events/december-communityday2026/
-URL:https://leekduck.com/events/december-communityday2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
- 026/2026-12-12-december-communityday2026/december-2026-community-day.jpg
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[CD] December Community Day 2026
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:january-communitydayclassic2027
-DTSTAMP:20261214T123342Z
-SUMMARY:[CD] January Community Day Classic
+DTSTAMP:20261215T182522Z
+SUMMARY:[CD] Treecko Community Day Classic
 DESCRIPTION:Starts at 19:00 EST\, ends at 22:00 EST.\n\nhttps://leekduck.co
  m/events/january-communitydayclassic2027/
 URL:https://leekduck.com/events/january-communitydayclassic2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/cd-default.jpg
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-01-02-january-communitydayclassic2027/treecko-community-day-class
+ ic.jpg
 DTSTART:20270102T190000Z
 DTEND:20270102T220000Z
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[CD] January Community Day Classic
+DESCRIPTION:[CD] Treecko Community Day Classic
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027
-DTSTAMP:20261214T123342Z
+DTSTAMP:20261215T182522Z
 SUMMARY:[CD] January Community Day
 DESCRIPTION:Starts at 19:00 EST\, ends at 22:00 EST.\n\nhttps://leekduck.co
  m/events/january-communityday2027/
@@ -68,7 +53,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027
-DTSTAMP:20261214T123342Z
+DTSTAMP:20261215T182522Z
 SUMMARY:[CD] February Community Day
 DESCRIPTION:Starts at 19:00 EST\, ends at 22:00 EST.\n\nhttps://leekduck.co
  m/events/february-communityday2027/
