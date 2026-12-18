@@ -12,14 +12,14 @@ X-PUBLISHED-TTL:PT1440M
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260322T044357Z
+DTSTART:20260323T035959Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:clone-special-raid-day-2026
-DTSTAMP:20261217T044357Z
+DTSTAMP:20261218T035959Z
 SUMMARY:[RD] Clone Special Raid Day
 DESCRIPTION:Starts at 05:00 EST\, ends at 04:59 EST.\n\nhttps://leekduck.co
  m/events/clone-special-raid-day-2026/
@@ -35,25 +35,25 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:super-mega-raid-day-january-2027
-DTSTAMP:20261217T044357Z
-SUMMARY:[RD] Super Mega Raid Day
+UID:froslass-super-mega-raid-day-2027
+DTSTAMP:20261218T035959Z
+SUMMARY:[RD] Froslass Super Mega Raid Day
 DESCRIPTION:Starts at 19:00 EST\, ends at 22:00 EST.\n\nhttps://leekduck.co
- m/events/super-mega-raid-day-january-2027/
-URL:https://leekduck.com/events/super-mega-raid-day-january-2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
+ m/events/froslass-super-mega-raid-day-2027/
+URL:https://leekduck.com/events/froslass-super-mega-raid-day-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/froslass-super-m
+ ega-raid-day-2027.jpg
 DTSTART:20270109T190000Z
 DTEND:20270109T220000Z
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[RD] Super Mega Raid Day
+DESCRIPTION:[RD] Froslass Super Mega Raid Day
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-30-2027
-DTSTAMP:20261217T044357Z
+DTSTAMP:20261218T035959Z
 SUMMARY:[RD] Super Mega Raid Day
 DESCRIPTION:Starts at 19:00 EST\, ends at 22:00 EST.\n\nhttps://leekduck.co
  m/events/super-mega-raid-day-january-30-2027/
@@ -70,7 +70,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raid-day-february-2027
-DTSTAMP:20261217T044357Z
+DTSTAMP:20261218T035959Z
 SUMMARY:[RD] Raid Day
 DESCRIPTION:Starts at 19:00 EST\, ends at 22:00 EST.\n\nhttps://leekduck.co
  m/events/raid-day-february-2027/
