@@ -12,14 +12,14 @@ X-PUBLISHED-TTL:PT1440M
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260325T034440Z
+DTSTART:20260326T040252Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:gigantamax-inteleon-max-battle-day-makeup
-DTSTAMP:20261220T034440Z
+DTSTAMP:20261221T040252Z
 SUMMARY:[MB] [Makeup] Gigantamax Inteleon Max Battle Day
 DESCRIPTION:Starts at 19:00 EST\, ends at 22:00 EST.\n\nhttps://leekduck.co
  m/events/gigantamax-inteleon-max-battle-day-makeup/
@@ -37,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-battle-day-january-2027
-DTSTAMP:20261220T034440Z
+DTSTAMP:20261221T040252Z
 SUMMARY:[MB] Max Battle Day
 DESCRIPTION:Starts at 19:00 EST\, ends at 22:00 EST.\n\nhttps://leekduck.co
  m/events/max-battle-day-january-2027/
