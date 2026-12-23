@@ -12,31 +12,14 @@ X-PUBLISHED-TTL:PT1440M
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260326T110000Z
+DTSTART:20260328T045226Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:max-mondays-2026-12-21
-DTSTAMP:20261222T053924Z
-SUMMARY:[MM] Dynamax Alolan Sandshrew during Max Monday
-DESCRIPTION:Starts at 11:00 EST\, ends at 02:00 EST.\n\nhttps://leekduck.co
- m/events/max-mondays-2026-12-21/
-URL:https://leekduck.com/events/max-mondays-2026-12-21/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/max-battles-kant
- o.jpg
-DTSTART:20261221T110000Z
-DTEND:20261222T020000Z
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[MM] Dynamax Alolan Sandshrew during Max Monday
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:max-mondays-2026-12-28
-DTSTAMP:20261222T053924Z
+DTSTAMP:20261223T045226Z
 SUMMARY:[MM] Dynamax Magikarp during Max Monday
 DESCRIPTION:Starts at 11:00 EST\, ends at 02:00 EST.\n\nhttps://leekduck.co
  m/events/max-mondays-2026-12-28/
@@ -53,7 +36,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-04
-DTSTAMP:20261222T053924Z
+DTSTAMP:20261223T045226Z
 SUMMARY:[MM] Dynamax Roggenrola during Max Monday
 DESCRIPTION:Starts at 11:00 EST\, ends at 02:00 EST.\n\nhttps://leekduck.co
  m/events/max-mondays-2027-01-04/
@@ -70,7 +53,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-11
-DTSTAMP:20261222T053924Z
+DTSTAMP:20261223T045226Z
 SUMMARY:[MM] Dynamax Slowpoke during Max Monday
 DESCRIPTION:Starts at 11:00 EST\, ends at 02:00 EST.\n\nhttps://leekduck.co
  m/events/max-mondays-2027-01-11/
@@ -87,7 +70,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-18
-DTSTAMP:20261222T053924Z
+DTSTAMP:20261223T045226Z
 SUMMARY:[MM] Dynamax Mareanie during Max Monday
 DESCRIPTION:Starts at 11:00 EST\, ends at 02:00 EST.\n\nhttps://leekduck.co
  m/events/max-mondays-2027-01-18/
@@ -104,7 +87,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-25
-DTSTAMP:20261222T053924Z
+DTSTAMP:20261223T045226Z
 SUMMARY:[MM] Dynamax Trapinch during Max Monday
 DESCRIPTION:Starts at 11:00 EST\, ends at 02:00 EST.\n\nhttps://leekduck.co
  m/events/max-mondays-2027-01-25/
