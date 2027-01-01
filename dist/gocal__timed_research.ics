@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:duolingo-timed-research-2026
-DTSTAMP:20261231T050534Z
+DTSTAMP:20270101T052932Z
 SUMMARY:[TR] Pokémon GO and Duolingo Timed Research
 DESCRIPTION:Starts at 01:00 EST\, ends at 04:59 EST.\n\nhttps://leekduck.co
  m/events/duolingo-timed-research-2026/
@@ -37,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-xp-every-day
-DTSTAMP:20261231T050534Z
+DTSTAMP:20270101T052932Z
 SUMMARY:[TR] Earn XP Every Day
 DESCRIPTION:Starts at 15:00 EST\, ends at 15:00 EST.\n\nhttps://leekduck.co
  m/events/earn-xp-every-day/
