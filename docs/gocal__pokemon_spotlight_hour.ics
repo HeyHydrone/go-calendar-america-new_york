@@ -12,31 +12,14 @@ X-PUBLISHED-TTL:PT1440M
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260405T230000Z
+DTSTART:20260407T045600Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:pokemonspotlighthour2026-12-31
-DTSTAMP:20270101T052932Z
-SUMMARY:[PSH] Plusle and Minun Spotlight Hour
-DESCRIPTION:Starts at 23:00 EST\, ends at 00:00 EST.\n\nhttps://leekduck.co
- m/events/pokemonspotlighthour2026-12-31/
-URL:https://leekduck.com/events/pokemonspotlighthour2026-12-31/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/pokemonspotlight
- hour.jpg
-DTSTART:20261231T230000Z
-DTEND:20270101T000000Z
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[PSH] Plusle and Minun Spotlight Hour
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-07
-DTSTAMP:20270101T052932Z
+DTSTAMP:20270102T045600Z
 SUMMARY:[PSH] Machop Spotlight Hour
 DESCRIPTION:Starts at 23:00 EST\, ends at 00:00 EST.\n\nhttps://leekduck.co
  m/events/pokemonspotlighthour2027-01-07/
@@ -53,7 +36,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-14
-DTSTAMP:20270101T052932Z
+DTSTAMP:20270102T045600Z
 SUMMARY:[PSH] Shroomish Spotlight Hour
 DESCRIPTION:Starts at 23:00 EST\, ends at 00:00 EST.\n\nhttps://leekduck.co
  m/events/pokemonspotlighthour2027-01-14/
@@ -70,7 +53,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-21
-DTSTAMP:20270101T052932Z
+DTSTAMP:20270102T045600Z
 SUMMARY:[PSH] Goldeen\, Remoraid\, and Finneon Spotlight Hour
 DESCRIPTION:Starts at 23:00 EST\, ends at 00:00 EST.\n\nhttps://leekduck.co
  m/events/pokemonspotlighthour2027-01-21/
@@ -87,7 +70,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-28
-DTSTAMP:20270101T052932Z
+DTSTAMP:20270102T045600Z
 SUMMARY:[PSH] Stunky Spotlight Hour
 DESCRIPTION:Starts at 23:00 EST\, ends at 00:00 EST.\n\nhttps://leekduck.co
  m/events/pokemonspotlighthour2027-01-28/

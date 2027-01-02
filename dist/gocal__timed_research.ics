@@ -12,32 +12,14 @@ X-PUBLISHED-TTL:PT1440M
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260220T010000Z
+DTSTART:20260320T150000Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:duolingo-timed-research-2026
-DTSTAMP:20270101T052932Z
-SUMMARY:[TR] Pokémon GO and Duolingo Timed Research
-DESCRIPTION:Starts at 01:00 EST\, ends at 04:59 EST.\n\nhttps://leekduck.co
- m/events/duolingo-timed-research-2026/
-URL:https://leekduck.com/events/duolingo-timed-research-2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
- 026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.j
- pg
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20270101
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[TR] Pokémon GO and Duolingo Timed Research
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:earn-xp-every-day
-DTSTAMP:20270101T052932Z
+DTSTAMP:20270102T045600Z
 SUMMARY:[TR] Earn XP Every Day
 DESCRIPTION:Starts at 15:00 EST\, ends at 15:00 EST.\n\nhttps://leekduck.co
  m/events/earn-xp-every-day/
